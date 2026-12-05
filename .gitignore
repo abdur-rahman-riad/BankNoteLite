@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/scan_log.csv
+data/*.tmp
+serial_eval.csv

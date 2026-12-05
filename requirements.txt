@@ -1,0 +1,8 @@
+streamlit>=1.50,<2
+onnxruntime>=1.18
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.0
+altair>=5
+Pillow>=10.0
+tzdata
