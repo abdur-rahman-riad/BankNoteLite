@@ -1,0 +1,19 @@
+# Netlify build config for the BankNoteLite repo.
+# This repo's real app is Streamlit (app.py), which Netlify cannot run.
+# Netlify only serves the static landing/redirect page below — it does not
+# install requirements.txt or touch app.py / core / ui at all.
+
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+    Service-Worker-Allowed = "/"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Content-Type = "application/manifest+json"
